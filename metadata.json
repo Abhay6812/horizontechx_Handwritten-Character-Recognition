@@ -1,0 +1,6 @@
+{
+  "name": "ScriptCNN Lab — Handwritten Character Recognition",
+  "description": "Interactive deep learning workbench, OpenCV preprocessing visualizer, and runnable Jupyter Notebook for MNIST and EMNIST handwritten character recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
